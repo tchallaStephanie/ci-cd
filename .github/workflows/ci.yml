@@ -2,8 +2,8 @@ on:
   push:
     branches: ['main']
 
-example_job_name:
-  build:
+jobs:
+  example_job:
     runs-on: ubuntu-slim
     steps:
     - name: Example
