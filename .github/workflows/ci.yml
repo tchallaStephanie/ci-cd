@@ -8,3 +8,5 @@ jobs:
     steps:
     - name: Example
       run: echo "My Ci"
+    - name: Show ip
+      run: ip a  
