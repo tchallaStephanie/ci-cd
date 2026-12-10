@@ -1,0 +1,10 @@
+on:
+  push:
+    branches: ['main']
+
+jobs:
+  build:
+    runs-on: ubuntu-slim
+    steps:
+      name: Example
+      run: echo "My Ci"
