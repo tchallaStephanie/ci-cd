@@ -9,4 +9,10 @@ jobs:
     - name: Example
       run: echo "My Ci"
     - name: Show ip
-      run: ip a  
+      run: ip a 
+
+  test_api: 
+    runs-on: ubuntu-slim
+    steps:
+      - name: "Test api endpoint"
+        run: node test.js     
