@@ -3,7 +3,7 @@ on:
     branches: ['main']
 
 jobs:
-  exple_job:
+  example_job:
     runs-on: ubuntu-slim
     steps:
     - name: Example
