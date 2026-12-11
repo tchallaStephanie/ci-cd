@@ -26,3 +26,5 @@ jobs:
         run: docker build --check .
       - name: Construire l'image
         run: docker build -t api:v1 .  
+      - name: Pousser l'image sur Docker Hub
+        run: docker push api:v1  
