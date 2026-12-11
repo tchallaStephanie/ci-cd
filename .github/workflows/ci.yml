@@ -27,7 +27,7 @@ jobs:
         run: docker build --check .
 
       - name: 2.Construire l'image
-        run: docker build -t api:v1 .  
+        run: docker build -t stephanietchalla/api:v1 .  
 
       - name: 3.Se connecter à Docker Hub
         with:
