@@ -1,5 +1,5 @@
 FROM node:latest
-WORKDIR api
+WORKDIR /api
 COPY . .
 RUN npm install 
 ENTRYPOINT ["node", "api.js"]
